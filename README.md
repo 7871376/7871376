@@ -1,16 +1,41 @@
-## Hi there 👋
+# Anthony V. Farrell
 
-<!--
-**7871376/7871376** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Principal Engineer | Software Architect | Technical Leader**
 
-Here are some ideas to get you started:
+*Architecting secure, scalable systems from concept through commercial launch.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a software engineering professional specializing in full-stack product development, application and data architecture, enterprise integration, business process automation, and technical leadership.
+
+My experience spans mission-critical enterprise systems, government applications, and independently developed commercial software. As Principal Engineer at VICTORY Codeworks, I conceived, architected, developed, and commercially launched MedsManager, a subscription-based iOS inventory forecasting application.
+
+## Selected Engineering Accomplishments
+
+| Achievement | Impact |
+| --- | --- |
+| **Top 5%** | Global ranking, MIT SOLVE 2022 Challenges |
+| **35,000** | Users supported by a state procurement transformation |
+| **80%** | Reduction in critical process approval times |
+| **30%** | Reduction in mean time to repair through object relationship modeling |
+
+## Technical Expertise
+
+| Discipline | Technologies & Competencies |
+| --- | --- |
+| Full-Stack Engineering | ASP.NET, VB.NET, C#, JavaScript, Python, React, Vite, Tailwind CSS |
+| Data Engineering | SQL Server, T-SQL, Data Modeling, Forecasting, Data Integrity |
+| Mobile Development | Swift, iOS, Capacitor, Xcode, Apple Watch, WidgetKit |
+| Enterprise Systems | K2, SmartForms, SmartObjects, SharePoint, BPM |
+| Cloud & Infrastructure | Azure, Vercel, GitHub, On-Premises Architecture |
+| Engineering Operations | Automated Builds, Testing, Deployment, Release Management |
+| Application Security | Encryption, Authorization, Secure Storage, Logging |
+| AI Engineering | LLM Evaluation, AI-Assisted Development, Human-in-the-Loop Systems |
+
+## Project Portfolio
+
+My portfolio highlights selected public and privately maintained projects, with an emphasis on engineering objectives, architecture, technologies, and accomplishments.
+
+## More About Me
+
+United States Navy veteran and former Chief Petty Officer.
+
+Professional website: [tonyfarrell.fyi](https://tonyfarrell.fyi)
