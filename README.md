@@ -34,6 +34,14 @@ My experience spans mission-critical enterprise systems, government applications
 
 My portfolio highlights selected public and privately maintained projects, with an emphasis on engineering objectives, architecture, technologies, and accomplishments.
 
+### [MedsManager](https://github.com/7871376/MedsManager-Showcase)
+
+Commercially released iOS healthcare and wellness inventory forecasting application. Conceived, architected, developed, and launched independently through VICTORY Codeworks.
+
+**Technologies:** React, Capacitor, Swift, iOS, Apple Watch, WidgetKit, RevenueCat.
+
+[Engineering showcase](https://github.com/7871376/MedsManager-Showcase) · [Product website](https://www.medsmanager.app) · Private source repository
+
 ## More About Me
 
 United States Navy veteran and former Chief Petty Officer.
