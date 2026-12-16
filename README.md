@@ -6,7 +6,7 @@
 
 I am a software engineering professional specializing in full-stack product development, application and data architecture, enterprise integration, business process automation, and technical leadership.
 
-My experience spans mission-critical enterprise systems, government applications, and independently developed commercial software. As Principal Engineer at VICTORY Codeworks, I conceived, architected, developed, and commercially launched MedsManager, a subscription-based iOS inventory forecasting application.
+My experience spans mission-critical enterprise systems, government applications, and independently developed commercial software. As Principal Engineer and "solopreneur" at VICTORY Codeworks, I conceived, architected, developed, and commercially launched MedsManager, a subscription-based iOS inventory forecasting application.
 
 ## Selected Engineering Accomplishments
 
