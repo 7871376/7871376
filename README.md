@@ -50,6 +50,14 @@ Cross-platform desktop engineering tool for architecture exploration, dependency
 
 [Engineering showcase](https://github.com/7871376/MedsManager-Architecture-Explorer-Showcase) · Private source repository
 
+### [Telephone Line](https://github.com/7871376/Telephone-Line-Showcase)
+
+Inter-application communication system facilitating collaboration between independent AI assistants, with an emphasis on durable messaging, reliable delivery, and human oversight. Currently in active development.
+
+**Technologies:** Python, JavaScript, PowerShell, SQLite, Windows UI Automation, Firefox Marionette.
+
+[Engineering showcase](https://github.com/7871376/Telephone-Line-Showcase) · Private source repository
+
 ## More About Me
 
 United States Navy veteran and former Chief Petty Officer.
