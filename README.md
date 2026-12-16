@@ -50,6 +50,14 @@ Cross-platform desktop engineering tool for architecture exploration, dependency
 
 [Engineering showcase](https://github.com/7871376/MedsManager-Architecture-Explorer-Showcase) · Private source repository
 
+### [MedsManager Architecture Discovery Engine (SADE)](https://github.com/7871376/MedsManager-Architecture-Discovery-Engine-Showcase)
+
+Source-driven software architecture discovery and relationship analysis engine, originally conceived to support the MedsManager Architecture Explorer. In active development toward a reusable engineering product.
+
+**Technologies:** Rust, Git, SQLite, AST analysis, Windows Service, CLI.
+
+[Engineering showcase](https://github.com/7871376/MedsManager-Architecture-Discovery-Engine-Showcase) · Private source code
+
 ### [Telephone Line](https://github.com/7871376/Telephone-Line-Showcase)
 
 Inter-application communication system facilitating collaboration between independent AI assistants, with an emphasis on durable messaging, reliable delivery, and human oversight. Currently in active development.
