@@ -42,6 +42,14 @@ Commercially released iOS healthcare and wellness inventory forecasting applicat
 
 [Engineering showcase](https://github.com/7871376/MedsManager-Showcase) · [Product website](https://www.medsmanager.app) · Private source repository
 
+### [MedsManager Architecture Explorer (MM2-AX)](https://github.com/7871376/MedsManager-Architecture-Explorer-Showcase)
+
+Cross-platform desktop engineering tool for architecture exploration, dependency visualization, and change-impact analysis, developed to support the ongoing maintenance of MedsManager.
+
+**Technologies:** Tauri, Rust, React, TypeScript, React Flow, JSON.
+
+[Engineering showcase](https://github.com/7871376/MedsManager-Architecture-Explorer-Showcase) · Private source repository
+
 ## More About Me
 
 United States Navy veteran and former Chief Petty Officer.
