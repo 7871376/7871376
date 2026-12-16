@@ -60,6 +60,6 @@ Inter-application communication system facilitating collaboration between indepe
 
 ## More About Me
 
-United States Navy veteran and former Chief Petty Officer.
+Protected United States Navy Veteran and Chief Petty Officer.
 
 Professional website: [tonyfarrell.fyi](https://tonyfarrell.fyi)
